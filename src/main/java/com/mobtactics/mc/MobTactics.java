@@ -35,7 +35,7 @@ public class MobTactics implements ClientModInitializer {
                 while (open.consumeClick()) want = true;
                 if (Cmd.pendingOpen) { Cmd.pendingOpen = false; want = true; }
                 if (Manager.wantOpen) { Manager.wantOpen = false; want = true; }
-                if (want && Manager.active() && mc.screen == null) GameScreen.open();
+                if (want && Manager.active() && Ui.currentScreen(mc) == null) GameScreen.open();
             } catch (Throwable t) {
                 LOG.error("client tick error", t);
             }
