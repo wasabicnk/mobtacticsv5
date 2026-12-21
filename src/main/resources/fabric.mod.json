@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "mobtactics",
+  "version": "${version}",
+  "name": "Mob Tactics",
+  "description": "Auto chess with Minecraft mobs: shop, bench, 3-star merges, origins and classes, items, augments, carousel and 7 bots. Singleplayer.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/mobtactics/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.mobtactics.mc.MobTactics"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
